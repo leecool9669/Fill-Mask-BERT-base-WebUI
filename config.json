@@ -1,0 +1,5 @@
+{
+  "model_id": "bert-base-uncased",
+  "pipeline_tag": "fill-mask",
+  "library_name": "transformers"
+}
